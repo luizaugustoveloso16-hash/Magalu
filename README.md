@@ -1,0 +1,2 @@
+# Magalu
+Queima de estoque 
